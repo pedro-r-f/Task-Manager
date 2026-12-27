@@ -38,7 +38,7 @@ No external libraries are required.
 Clone this repository:
 
 ```bash
-git clone YOUR_REPOSITORY_URL
+git clone https://github.com/pedro-r-f/Task-Manager.git
 ```
 
 
